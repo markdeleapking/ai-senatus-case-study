@@ -2,7 +2,7 @@
 
 **A public chamber where simulated senators debate real measures, cite their sources and vote on the record. Visitors watch and can put a question on the docket.**
 
-[Live site](https://aisenatus.com) · [Three minute film](https://youtu.be/hc0H-5yMJjw) · Built and run by [Mark King](https://markdeleapking.com)
+[Live site](https://aisenatus.com) · [Three minute film](https://youtu.be/hc0H-5yMJjw) · Built and run by [Mark DeLeap King](https://markdeleapking.com)
 
 ![Aisenatus home page](screenshots/desktop.png)
 
